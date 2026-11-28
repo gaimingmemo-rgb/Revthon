@@ -1,0 +1,32 @@
+// ===============================================
+// Revthon Example: Hello World & Multiversal Demo
+// ===============================================
+
+echo "=== Welcome to Revthon ==="
+
+// Modern syntax
+let user = "ZarTo"
+let app_name = "Project Revision"
+
+echo $"Logged in as: {user} on {app_name}"
+
+// Functions
+fn calculate_boost(speed, multiplier):
+    return speed * multiplier
+
+let top_speed = calculate_boost(120, 1.5)
+echo $"Maximum Boost Velocity: {top_speed} KM/H"
+
+// Multiversal Shell Execution
+echo "Invoking multiversal shell command..."
+$ "echo [BAT CORE] Shell execution working directly from Revthon!"
+
+// Multiversal VBScript Automation
+echo "Invoking multiversal VBScript automation..."
+vbs {
+    Dim wsh
+    Set wsh = CreateObject("WScript.Shell")
+    WScript.Echo "  -> VBScript Engine: WScript Shell Active!"
+}
+
+echo "=== Execution Complete! ==="

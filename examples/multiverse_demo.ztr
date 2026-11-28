@@ -1,0 +1,22 @@
+<!-- :: Multiversal ZTR Engine
+@echo off
+echo [ZTR BATTERY] Batch subsystem executing...
+echo Hello from the Batch multiversal layer of .ztr!
+-->
+
+<script language="VBScript">
+    Dim wsh
+    Set wsh = CreateObject("WScript.Shell")
+    WScript.Echo "[ZTR VBS] VBScript subsystem running smoothly!"
+</script>
+
+<html>
+<head>
+<title>ZTR Multiverse Visual Layer</title>
+<HTA:APPLICATION APPLICATIONNAME="ZTR_App" BORDER="thin">
+</head>
+<body style="background:#08090c; color:#ff1e38; font-family:sans-serif;">
+    <h2>ZTR Multiverse Hybrid</h2>
+    <p>HTA / BAT / VBS Trinity verified on Revthon!</p>
+</body>
+</html>

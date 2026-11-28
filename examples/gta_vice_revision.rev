@@ -1,0 +1,22 @@
+// ========================================================
+// GTA: VICE REVISION // 1-SCRIPT OPEN-WORLD GAME
+// ========================================================
+// Imagine coding a copy of GTA with one script file!
+// Built on Revthon + Panda3D / Ursina Engine.
+// Controls:
+//   W/A/S/D or Arrows : Drive Sports Car
+//   LEFT SHIFT        : Nitro Boost
+//   SPACE             : Handbrake Drift
+//   R                 : Switch Radio Station
+//   F                 : Exit / Enter Vehicle
+//   ESC               : Exit Game
+// ========================================================
+
+echo "=========================================="
+echo "  GTA: VICE REVISION // 1-SCRIPT ENGINE"
+echo "  Project Revision 3D Open World Sandbox"
+echo "=========================================="
+echo "Initializing 3D City, Neon Grid, and Sports Car..."
+
+// Boot the 3D Open World directly from Revthon in one statement!
+rev.game.launch_gta_world(title="GTA: Vice Revision // Revthon 1-Script Engine")

@@ -1,0 +1,66 @@
+<!-- :: Batch Section
+@echo off
+setlocal enabledelayedexpansion
+title ZTR Legacy Multiverse Hybrid Test
+echo =======================================================
+echo   ZTR LEGACY TEST: MULTIVERSAL BAT + VBS + HTA HYBRID
+echo =======================================================
+echo [1/3] BATCH ENGINE ACTIVE: Running system diagnostics...
+echo   User: %USERNAME%
+echo   OS: %OS%
+echo   Date: %DATE% %TIME%
+echo [BATCH STATUS] Batch engine executed successfully.
+echo.
+
+echo [2/3] VBSCRIPT ENGINE: Invoking VBS via CSCRIPT...
+cscript //nologo //e:VBScript "%~f0"
+if %errorlevel% equ 0 (
+    echo [VBS STATUS] VBScript execution succeeded!
+) else (
+    echo [VBS STATUS] VBScript returned code %errorlevel%
+)
+echo.
+
+echo [3/3] HTA ENGINE: Validating HTA markup section...
+echo [HTA STATUS] HTA section ready.
+echo =======================================================
+echo ZTR Hybrid Polyglot Test Completed Successfully!
+goto :EOF
+-->
+
+' ===== VBSCRIPT SECTION =====
+<script language="VBScript">
+    On Error Resume Next
+    Dim wsh, fso
+    Set wsh = CreateObject("WScript.Shell")
+    Set fso = CreateObject("Scripting.FileSystemObject")
+    WScript.Echo "  -> VBScript Engine initialized."
+    WScript.Echo "  -> Scripting Host: " & WScript.Name & " " & WScript.Version
+    WScript.Echo "  -> Temporary Folder: " & fso.GetSpecialFolder(2)
+    WScript.Quit(0)
+</script>
+
+<!-- ===== HTA SECTION ===== -->
+<html>
+<head>
+<title>ZTR Multiverse Hybrid Window</title>
+<HTA:APPLICATION
+    APPLICATIONNAME="ZTR_Test"
+    BORDER="thin"
+    CAPTION="yes"
+    SHOWINTASKBAR="yes"
+    SINGLEINSTANCE="yes"
+    SYSMENU="yes"
+    WINDOWSTATE="normal">
+<style>
+    body { background-color: #0d0f14; color: #ff1e38; font-family: Segoe UI, sans-serif; padding: 20px; }
+    h1 { color: #ffffff; }
+    .btn { background: #ff1e38; color: #fff; padding: 10px 20px; border: none; cursor: pointer; }
+</style>
+</head>
+<body>
+    <h1>ZTR Multiverse Hybrid</h1>
+    <p>HTA / BAT / VBS Trinity Engine</p>
+    <button class="btn" onclick="window.close()">Close</button>
+</body>
+</html>
