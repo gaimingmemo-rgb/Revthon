@@ -63,7 +63,8 @@ def cmd_run(args):
     compiler = RevthonCompiler()
     py_code = compiler.transpile(code, filename=target)
     runtime = RevRuntime()
-    return runtime.execute(py_code, filename=target)
+    runtime.execute(py_code, filename=target)
+    return 0
 
 def cmd_test_ztr(args):
     target = args.file
@@ -222,6 +223,12 @@ def cmd_info(args):
     return 0
 
 def main():
+    # If the user passes a file directly (e.g. `revthon script.rev`), automatically prepend 'run'
+    if len(sys.argv) > 1 and not sys.argv[1].startswith('-') and sys.argv[1] not in (
+        "run", "test-ztr", "gta", "repl", "init", "build", "install", "test", "info", "-h", "--help"
+    ):
+        sys.argv.insert(1, "run")
+
     parser = argparse.ArgumentParser(prog="revthon", description="Revthon Multiversal Programming Language")
     subparsers = parser.add_subparsers(dest="subcommand")
 

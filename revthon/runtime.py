@@ -47,6 +47,7 @@ def echo(*args, **kwargs):
         sys.stdout.flush()
 
 println = echo
+print = echo
 print_alias = echo
 
 def sh(cmd_or_script: str, capture: bool = False, timeout: int = None):
