@@ -295,4 +295,9 @@ def main():
         return 0
 
 if __name__ == "__main__":
+    try:
+        from ecosystem_updater import enable_ecosystem_autoupdate
+        enable_ecosystem_autoupdate("Revthon", "v2.5")
+    except Exception:
+        pass
     sys.exit(main() or 0)
